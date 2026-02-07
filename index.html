@@ -1,0 +1,23 @@
+<html>
+  <head>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&family=Spinnaker&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <h1>Generate a <span id="next-line">random password</span></h1>
+    <h4>Never use an insecure password again.</h4>
+    <button onclick="randPasswordGenerator()">Generate Password</button>
+    <h3 id="separator"></h3>
+    <div>
+      <p id="first-password"></p>
+      <p id="second-password"></p>
+    </div>
+    <button onclick="reset()">Reset</button>
+    <script src="index.js"></script>
+  </body>
+</html>
